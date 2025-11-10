@@ -1,0 +1,93 @@
+body {
+	display: flex;
+	font-family: "Lexend Deca";
+	height: 100vh;
+}
+* {
+	margin: 0;
+}
+main {
+	display: flex;
+	flex-direction: column;
+}
+.sedans-logo {
+	position: relative;
+	width: 40px;
+	height: 40px;
+}
+.sedans-logo svg:nth-child(1) {
+	position: absolute;
+	top: 0px;
+	left: 0px;
+}
+.sedans-logo svg:nth-child(2) {
+	position: absolute;
+	top: 8px;
+	left: 20px;
+}
+section {
+	padding: 50px 30px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-evenly;
+	gap: 30px;
+}
+main section:nth-child(1) {
+	background-color: #e28625;
+	border-radius: 8px 8px 0px 0px;
+}
+main section:nth-child(2) {
+	background-color: #006971;
+}
+main section:nth-child(3) {
+	background-color: #004140;
+	border-radius: 0px 0px 8px 8px;
+}
+h2 {
+	font-family: "Big Shoulders";
+	color: #f2f2f2;
+	font-weight: 450;
+	font-size: 36px;
+}
+p {
+	color: #ffffffd2;
+	font-size: 12px;
+	font-weight: 300;
+	line-height: 20px;
+}
+button {
+	width: 50%;
+	padding: 12px;
+	font-family: "Lexend Deca";
+	border-radius: 999px;
+	border: 2px solid white;
+	background-color: white;
+}
+button:hover {
+	background-color: transparent;
+	color: white;
+	border: 2px solid white;
+}
+main section:nth-child(1) button {
+	color: #e28625;
+}
+main section:nth-child(2) button {
+	color: #006971;
+}
+main section:nth-child(3) button {
+	color: #004140;
+}
+main section:nth-child(1) button:hover {
+	color: white;
+}
+main section:nth-child(2) button:hover {
+	color: white;
+}
+main section:nth-child(3) button:hover {
+	color: white;
+}
+@media screen and (min-width: 1440px) {
+	main {
+		flex-direction: row;
+	}
+}
